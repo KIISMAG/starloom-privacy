@@ -1,6 +1,6 @@
 # Starloom privacy policy
 
-Starloom Games provides this offline Android version of Starloom (0.2). This policy applies to all players, including children.
+Starloom Games provides this offline Android versions 0.2 and 0.2.1 of Starloom. This policy applies to all players, including children.
 
 ## What stays on your device
 
@@ -14,4 +14,4 @@ You can remove all saved game information by clearing app storage in Android set
 
 ## Contact
 
-Adults and parents can contact Starloom Games through the developer email listed on Google Play. Please do not include personal information about a child. If you send an email, we use the address and information you provide to respond to your request.
+Adults and parents can contact Starloom Games through the developer email listed on Google Play (ismagilov.konstantin@gmail.com). Please do not include personal information about a child. If you send an email, we use the address and information you provide to respond to your request.
