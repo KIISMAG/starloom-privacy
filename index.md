@@ -1,6 +1,6 @@
 # Starloom privacy policy
 
-Starloom Games provides this offline Android versions 0.2 and 0.2.1 of Starloom. This policy applies to all players, including children.
+Starloom Games provides offline Android versions 0.2 and 0.2.1 of Starloom. This policy applies to all players, including children.
 
 ## What stays on your device
 
